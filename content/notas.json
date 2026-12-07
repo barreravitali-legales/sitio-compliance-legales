@@ -1,1 +1,12 @@
-{ "items": [] }
+{
+  "items": [
+    {
+      "title": "Lo que cambió en la IGJ durante 2026",
+      "date": "2026-12-06T21:21:00.000-03:00",
+      "tags": [
+        "IGJ Derecho Societario Compliance"
+      ],
+      "body": "Este año la IGJ sacó una batería de resoluciones generales que simplifican bastante el régimen registral de sociedades: la RG 3/2026 flexibiliza el régimen de administradores, la RG 4/2026 desburocratiza la inscripción de sociedades extranjeras y admite documentación digital, la RG 5/2026 digitaliza trámites antes en papel, la RG 9/2026 reforma la presentación de estados contables, y la RG 11/2026 elimina la obligatoriedad general del dictamen de precalificación profesional.\n\n\n\nPara quienes trabajamos revisando legajos societarios, el cambio se nota en el día a día: menos certificaciones redundantes, menos papel y procesos más previsibles. La consulta pública sigue abierta, así que todavía puede venir más."
+    }
+  ]
+}
